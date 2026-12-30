@@ -186,3 +186,9 @@ Discussões recentes de profissionais abordam falhas repetitivas, rolamentos, va
 
 ## Próxima etapa de produção
 Produzir primeiro M01–M05 como artigos completos, com referências específicas por afirmação, exemplos didáticos originais, checklist de inspeção e perguntas frequentes. Em paralelo, completar a busca de fontes primárias dos outros 15 temas. Submeter cada artigo a revisão técnica individual. Somente após aprovação explícita mudar o status para “aprovado tecnicamente” e liberar publicação.
+
+## Aprovação do lote editorial
+
+- **Status:** aprovado para desenvolvimento editorial.
+- **Escopo da aprovação:** seleção e organização das 20 pautas iniciais. Esta aprovação não equivale à aprovação técnica dos artigos finais nem autoriza publicação automática.
+- **Próxima etapa:** aprofundar a pesquisa de cada pauta em fontes primárias e confiáveis, registrar referências, versão/data e limitações, e preparar os textos para revisão técnica antes de qualquer publicação.
